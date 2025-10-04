@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<HBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="pngedu.ui.CourseController"
+      spacing="20"
+      prefWidth="800"
+      prefHeight="400">
+
+    <!-- Left side: Input fields and buttons -->
+    <VBox spacing="10" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10">
+        <GridPane hgap="8" vgap="8">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="30"/>
+                <ColumnConstraints percentWidth="70"/>
+            </columnConstraints>
+
+            <Label text="Course Code:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="codeField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Course Title:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="titleField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Credit Hours:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="creditField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <HBox spacing="10">
+            <Button text="Add Course" onAction="#onAddCourse"/>
+            <Button text="Enroll Student" onAction="#onOpenEnrollDialog"/>
+        </HBox>
+    </VBox>
+
+    <!-- Right side: List of courses -->
+    <VBox spacing="8">
+        <Label text="Available Courses" style="-fx-font-weight:bold;"/>
+        <ListView fx:id="courseList" prefWidth="400" prefHeight="300"/>
+    </VBox>
+
+</HBox>

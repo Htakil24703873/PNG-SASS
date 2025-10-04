@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="pngedu.ui.MainController">
+    <top>
+        <ToolBar>
+            <Label text="PNG Education Manager" style="-fx-font-weight:bold; -fx-font-size:16px;"/>
+            <Pane HBox.hgrow="ALWAYS" />
+            <Button text="About" onAction="#onAbout"/>
+        </ToolBar>
+    </top>
+    <center>
+        <TabPane fx:id="tabPane">
+            <tabs>
+                <Tab text="Student Registration">
+                    <fx:include source="student_tab.fxml" />
+                </Tab>
+                <Tab text="Course Enrolment">
+                    <fx:include source="course_tab.fxml" />
+                </Tab>
+                <Tab text="Scores Entry">
+                    <fx:include source="score_tab.fxml" />
+                </Tab>
+                <Tab text="Report Card">
+                    <fx:include source="report_tab.fxml" />
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+</BorderPane>

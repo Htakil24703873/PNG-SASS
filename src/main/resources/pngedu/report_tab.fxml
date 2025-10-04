@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="pngedu.ui.ReportController"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <!-- Top row: Select student -->
+    <HBox spacing="15">
+        <VBox spacing="5">
+            <Label text="Select Student:" />
+            <ChoiceBox fx:id="studentChoice" prefWidth="200" />
+        </VBox>
+        <VBox spacing="5" alignment="bottom_center">
+            <Button text="Generate Report" onAction="#onGenerateReport" />
+        </VBox>
+    </HBox>
+
+    <!-- Report Display -->
+    <Label text="Report Card" />
+    <TextArea fx:id="reportArea" editable="false" prefHeight="400" prefWidth="600" wrapText="true" />
+
+</VBox>
